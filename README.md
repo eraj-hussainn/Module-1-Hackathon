@@ -1,22 +1,19 @@
-# QuickServe Hackathon - HTML/CSS/Bootstrap Edition
+# QuickServe — Soft UI Responsive No-JavaScript Website
 
-This version intentionally contains **NO JavaScript**.
+Built from scratch with HTML5, CSS3, Bootstrap 5 CSS and Font Awesome. No JavaScript files are used.
 
-## Technologies
-- HTML5
-- CSS3
-- Bootstrap 5.3 CDN
-- Bootstrap Icons CDN favicon
-- Absolute HTTPS image URLs
+## Responsive
+- Desktop
+- Tablet
+- Mobile
+- Dedicated breakpoint at 500px
+- Responsive CSS/HTML-only mobile hamburger using `<details>`
 
-## Pages
-Home, Services, Provider Profile, Booking, How It Works, About Us, Contact, Login, Register, Customer Dashboard, Provider Dashboard.
+## Main areas
+Home, Services, Providers, Provider Profile, Booking, Customer Dashboard, Provider Dashboard, Review, How It Works, About, Contact, Login and Register.
 
-## Important limitation
-Because JavaScript and a backend/database are not included, this is a **responsive static prototype**. HTML forms use normal navigation and HTML5 validation. A real unique booking ID, authentication, database persistence, provider status updates, and review storage require a backend such as PHP/MySQL, Supabase, Firebase, etc.
+## Assets
+All photos use absolute Unsplash image URLs. Favicon uses an absolute jsDelivr Twemoji URL. Bootstrap and Font Awesome use CDN URLs.
 
-If your hackathon strictly requires all mandatory workflow features to function after refresh, a backend is required even if JavaScript is not used.
-
-
-## Responsive / No JavaScript
-The site uses Bootstrap 5 responsive grid utilities plus custom CSS media queries. The navigation intentionally uses CSS wrapping rather than a JavaScript hamburger menu, so there is no JavaScript dependency.
+## Hackathon note
+This is a front-end prototype. Real authentication, database persistence and provider/customer state changes require a backend such as PHP/MySQL, Firebase or Supabase. This version intentionally contains no JavaScript.

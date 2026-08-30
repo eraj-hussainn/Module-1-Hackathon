@@ -2,271 +2,464 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Home | QuickServe</title>
    <link rel="icon" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/tools.svg" type="image/svg+xml">
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
   </head>
   <body>
-    <nav class="navbar">
-      <div class="container d-flex align-items-center justify-content-between">
-        <a href="index.html" class="d-block"
-          ><div class="brand">Quick<span>Serve</span></div>
-          <div class="tagline">Local Services. Simplified.</div></a
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"
+          ><span class="brand-mark"
+            ><i class="fa-solid fa-location-dot"></i></span
+          >Quick<span>Serve</span></a
         >
-        <div class="d-flex align-items-center gap-2">
-          <ul class="navbar-nav flex-row flex-wrap justify-content-center">
-            <li class="nav-item">
-              <a class="nav-link active" href="index.html">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="services.html">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="how-it-works.html">How It Works</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html">About Us</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
-            </li>
-          </ul>
-          <a class="nav-link d-none d-lg-block" href="provider-dashboard.html"
-            >♙ Become a Provider</a
-          >
-          <a class="btn-outline ms-2" href="login.html">Login</a>
-          <a class="btn-orange ms-1" href="register.html">Register</a>
+        <nav class="nav-links">
+          <a class="active" href="index.html">Home</a
+          ><a class="" href="services.html">Services</a
+          ><a class="" href="providers.html">Providers</a
+          ><a class="" href="how-it-works.html">How It Works</a
+          ><a class="" href="about.html">About Us</a
+          ><a class="" href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-light" href="login.html">Login</a
+          ><a class="btn btn-primary" href="register.html">Register</a>
+        </div>
+        <details class="nav-toggle">
+          <summary class="menu-button">
+            <i class="fa-solid fa-bars"></i>
+          </summary>
+        </details>
+        <div class="mobile-nav">
+          <a href="index.html">Home</a><a href="services.html">Services</a
+          ><a href="providers.html">Providers</a
+          ><a href="how-it-works.html">How It Works</a
+          ><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+          <div class="mobile-actions">
+            <a class="btn btn-light" href="login.html">Login</a
+            ><a class="btn btn-primary" href="register.html">Register</a>
+          </div>
         </div>
       </div>
-    </nav>
-    <section class="hero">
-      <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-6">
-            <div class="badge text-bg-light border mb-3">
-              ★ Trusted by 1000+ Customers
-            </div>
-            <h1>
-              Find Trusted Local<br />Service Providers <span>Near You</span>
-            </h1>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="badge-soft"
+              ><i class="fa-solid fa-sparkles"></i> Trusted local help, made
+              simple</span
+            >
+            <h1>Get things done.<br /><em>Without the hassle.</em></h1>
             <p>
-              Book expert professionals for your home and business services with
-              ease and confidence.
+              Find dependable professionals for everyday home and business
+              needs. Compare services, choose a provider and send your request
+              in a few easy steps.
             </p>
-            <div class="search-box">
-              <form action="services.html" class="row g-2">
-                <div class="col-md-5">
-                  <select class="form-select">
-                    <option>Select Service</option>
-                    <option>Plumbing</option>
-                    <option>Electrical</option>
-                    <option>AC Repair</option>
-                    <option>Cleaning</option>
-                  </select>
-                </div>
-                <div class="col-md-4">
-                  <input class="form-control" placeholder="Enter Location" />
-                </div>
-                <div class="col-md-3">
-                  <button class="btn-orange w-100">Search</button>
-                </div>
-              </form>
+            <form class="hero-search" action="services.html">
+              <select>
+                <option>Select a service</option>
+                <option>Cleaning</option>
+                <option>Plumbing</option>
+                <option>Electrical</option></select
+              ><input placeholder="Enter your area" /><button
+                class="btn btn-primary"
+              >
+                Find a provider
+              </button>
+            </form>
+            <div class="mini-trust">
+              <div><strong>2,000+</strong>Verified providers</div>
+              <div><strong>15,000+</strong>Jobs completed</div>
+              <div><strong>4.8/5</strong>Average rating</div>
             </div>
           </div>
-          <div class="col-lg-6">
-            <img
-              class="hero-img"
-              src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=85"
-              alt="Local service professional"
-            />
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=85"
+            alt="Professional service provider"
+          />
+        </div>
+      </section>
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">Popular categories</div>
+            <h2>Services for everyday life</h2>
+            <p>
+              From quick fixes to bigger projects, discover professionals ready
+              to help.
+            </p>
+            <div class="soft-line"></div>
           </div>
-        </div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="container">
-        <div class="section-title">
-          <div class="eyebrow">Popular Services</div>
-          <h2>Explore Our Top Services</h2>
-          <div class="line"></div>
-        </div>
-        <div class="row g-4">
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">🔧</div>
+          <div class="cards">
+            <a class="service-card" href="services.html"
+              ><div class="icon blue">
+                <i class="fa-solid fa-faucet-drip"></i>
+              </div>
               <h5>Plumbing</h5>
-              <p class="small-muted">
-                Expert plumbing solutions for your home.
-              </p>
-              <div class="price">From Rs. 1,500</div></a
-            >
-          </div>
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">⚡</div>
+              <p>Leaks, taps & pipes</p>
+              <div class="from">From Rs. 1,500</div></a
+            ><a class="service-card" href="services.html"
+              ><div class="icon orange"><i class="fa-solid fa-bolt"></i></div>
               <h5>Electrical</h5>
-              <p class="small-muted">Safe & reliable electrical services.</p>
-              <div class="price">From Rs. 1,200</div></a
-            >
-          </div>
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">❄️</div>
+              <p>Wiring & repairs</p>
+              <div class="from">From Rs. 1,200</div></a
+            ><a class="service-card" href="services.html"
+              ><div class="icon blue">
+                <i class="fa-solid fa-snowflake"></i>
+              </div>
               <h5>AC Repair</h5>
-              <p class="small-muted">Fast & professional AC repair.</p>
-              <div class="price">From Rs. 1,800</div></a
-            >
-          </div>
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">🧹</div>
+              <p>Cooling & maintenance</p>
+              <div class="from">From Rs. 1,800</div></a
+            ><a class="service-card" href="services.html"
+              ><div class="icon green"><i class="fa-solid fa-broom"></i></div>
               <h5>Cleaning</h5>
-              <p class="small-muted">Home & office cleaning services.</p>
-              <div class="price">From Rs. 1,000</div></a
-            >
-          </div>
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">🪚</div>
+              <p>Home & office</p>
+              <div class="from">From Rs. 1,000</div></a
+            ><a class="service-card" href="services.html"
+              ><div class="icon orange"><i class="fa-solid fa-hammer"></i></div>
               <h5>Carpentry</h5>
-              <p class="small-muted">Skilled carpenters for every need.</p>
-              <div class="price">From Rs. 1,700</div></a
-            >
-          </div>
-          <div class="col-6 col-lg-4">
-            <a href="services.html" class="service-card d-block"
-              ><div class="service-icon">🎨</div>
+              <p>Furniture & repairs</p>
+              <div class="from">From Rs. 1,700</div></a
+            ><a class="service-card" href="services.html"
+              ><div class="icon purple">
+                <i class="fa-solid fa-paint-roller"></i>
+              </div>
               <h5>Painting</h5>
-              <p class="small-muted">Quality painting for beautiful spaces.</p>
-              <div class="price">From Rs. 1,400</div></a
+              <p>Walls & spaces</p>
+              <div class="from">From Rs. 1,400</div></a
             >
           </div>
         </div>
-      </div>
-    </section>
-    <section class="section section-soft">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-4">
-            <div class="section-title text-start mb-0">
-              <div class="eyebrow">How It Works</div>
-              <h2>Get Your Service in 4 Simple Steps</h2>
+      </section>
+      <section class="section cream">
+        <div class="container">
+          <div class="section-head">
+            <div class="kicker">Featured professionals</div>
+            <h2>People you can count on</h2>
+            <p>Browse highly rated providers and see who fits your needs.</p>
+            <div class="soft-line"></div>
+          </div>
+          <div class="providers">
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+                alt="Ahmed HomeFix"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>Ahmed HomeFix</h4>
+                    <p>
+                      <i class="fa-solid fa-location-dot"></i> Gulshan, Karachi
+                    </p>
+                  </div>
+                  <div class="rating">★ 4.9</div>
+                </div>
+                <p>Plumbing & Carpentry</p>
+                <div class="tags">
+                  <span class="tag">8 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,500</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=80"
+                alt="PowerPro Services"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>PowerPro Services</h4>
+                    <p>
+                      <i class="fa-solid fa-location-dot"></i> PECHS, Karachi
+                    </p>
+                  </div>
+                  <div class="rating">★ 4.8</div>
+                </div>
+                <p>Electrical & AC Repair</p>
+                <div class="tags">
+                  <span class="tag">6 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,200</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80"
+                alt="FreshNest Cleaners"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>FreshNest Cleaners</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> DHA, Karachi</p>
+                  </div>
+                  <div class="rating">★ 4.9</div>
+                </div>
+                <p>Home & Office Cleaning</p>
+                <div class="tags">
+                  <span class="tag">5 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,000</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1601058268499-e52658b8bb88?auto=format&fit=crop&w=900&q=80"
+                alt="CraftLine"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>CraftLine</h4>
+                    <p>
+                      <i class="fa-solid fa-location-dot"></i> Johar, Karachi
+                    </p>
+                  </div>
+                  <div class="rating">★ 4.7</div>
+                </div>
+                <p>Carpentry & Furniture</p>
+                <div class="tags">
+                  <span class="tag">9 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,700</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80"
+                alt="ColorNest"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>ColorNest</h4>
+                    <p>
+                      <i class="fa-solid fa-location-dot"></i> Clifton, Karachi
+                    </p>
+                  </div>
+                  <div class="rating">★ 4.8</div>
+                </div>
+                <p>Interior & Exterior Painting</p>
+                <div class="tags">
+                  <span class="tag">7 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,400</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+            <article class="provider-card">
+              <img
+                src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80"
+                alt="CoolCare Experts"
+              />
+              <div class="provider-body">
+                <div class="provider-top">
+                  <div>
+                    <h4>CoolCare Experts</h4>
+                    <p>
+                      <i class="fa-solid fa-location-dot"></i> North Nazimabad
+                    </p>
+                  </div>
+                  <div class="rating">★ 4.8</div>
+                </div>
+                <p>AC Repair & Maintenance</p>
+                <div class="tags">
+                  <span class="tag">7 years experience</span
+                  ><span class="tag">Verified</span>
+                </div>
+                <div class="provider-footer">
+                  <div class="price">From <strong>Rs. 1,800</strong></div>
+                  <a class="btn btn-soft" href="provider.html">Profile</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">Simple process</div>
+            <h2>Book in four comfortable steps</h2>
+            <div class="soft-line"></div>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step-number">1</div>
+              <h4>Find a service</h4>
+              <p>Choose a category and explore local professionals.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <h4>Send a request</h4>
+              <p>Select your date, time, location and describe the job.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <h4>Get the work done</h4>
+              <p>
+                Your provider accepts the request and completes the service.
+              </p>
+            </div>
+            <div class="step">
+              <div class="step-number">4</div>
+              <h4>Review</h4>
+              <p>Rate the completed service and help others choose well.</p>
             </div>
           </div>
-          <div class="col-lg-8">
-            <div class="row g-3">
-              <div class="col-6 col-md-3 text-center">
-                <div class="step-number">1</div>
-                <h6 class="mt-3 fw-bold">Search</h6>
-                <p class="small-muted">Find the service you need.</p>
+        </div>
+      </section>
+      <section class="section cream">
+        <div class="container split">
+          <img
+            src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80"
+            alt="Team working together"
+          />
+          <div>
+            <div class="kicker">Why QuickServe?</div>
+            <h2 style="color: var(--navy); font-size: 36px; font-weight: 850">
+              A calmer way to find local help.
+            </h2>
+            <p style="color: var(--muted)">
+              We bring scattered calls and messages into one clear, friendly
+              place.
+            </p>
+            <div class="check-list">
+              <div class="check-item">
+                <div class="check">✓</div>
+                <div>
+                  <strong>Verified professionals</strong
+                  ><span
+                    >Profiles show service, location, experience and
+                    ratings.</span
+                  >
+                </div>
               </div>
-              <div class="col-6 col-md-3 text-center">
-                <div class="step-number">2</div>
-                <h6 class="mt-3 fw-bold">Book</h6>
-                <p class="small-muted">Choose a provider and book.</p>
+              <div class="check-item">
+                <div class="check">✓</div>
+                <div>
+                  <strong>Clear booking flow</strong
+                  ><span
+                    >Every request has its own booking reference and
+                    status.</span
+                  >
+                </div>
               </div>
-              <div class="col-6 col-md-3 text-center">
-                <div class="step-number">3</div>
-                <h6 class="mt-3 fw-bold">Get Service</h6>
-                <p class="small-muted">Professional completes the work.</p>
+              <div class="check-item">
+                <div class="check">✓</div>
+                <div>
+                  <strong>Trust through reviews</strong
+                  ><span
+                    >Customers can review a provider after completion.</span
+                  >
+                </div>
               </div>
-              <div class="col-6 col-md-3 text-center">
-                <div class="step-number">4</div>
-                <h6 class="mt-3 fw-bold">Review</h6>
-                <p class="small-muted">Rate your experience.</p>
-              </div>
+            </div>
+            <a class="btn btn-primary" href="services.html"
+              >Explore services <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-head center">
+            <div class="kicker">QuickServe community</div>
+            <h2>Growing with every completed job</h2>
+            <div class="soft-line"></div>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <strong>10K+</strong><span>Happy customers</span>
+            </div>
+            <div class="stat">
+              <strong>2K+</strong><span>Verified providers</span>
+            </div>
+            <div class="stat">
+              <strong>15K+</strong><span>Services completed</span>
+            </div>
+            <div class="stat">
+              <strong>4.8/5</strong><span>Average rating</span>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="section">
-      <div class="container">
-        <div class="row text-center g-4">
-          <div class="col-6 col-lg-3">
-            <div class="stats">1200+</div>
-            <p>Happy Customers</p>
-          </div>
-          <div class="col-6 col-lg-3">
-            <div class="stats">200+</div>
-            <p>Verified Providers</p>
-          </div>
-          <div class="col-6 col-lg-3">
-            <div class="stats">2500+</div>
-            <p>Services Completed</p>
-          </div>
-          <div class="col-6 col-lg-3">
-            <div class="stats">4.8/5</div>
-            <p>Average Rating</p>
+      </section>
+      <section class="section pt-0">
+        <div class="container">
+          <div class="cta">
+            <div>
+              <h2>Ready to get something done?</h2>
+              <p>Find a trusted local professional today.</p>
+            </div>
+            <a class="btn btn-primary" href="services.html">Browse services</a>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="container pb-5">
-      <div
-        class="cta d-flex align-items-center justify-content-between flex-wrap gap-3"
-      >
-        <div>
-          <h2 class="fw-bold">Ready to Book Your Service?</h2>
-          <p class="mb-0">
-            Join thousands of happy customers and get your service done
-            hassle-free.
-          </p>
-        </div>
-        <a href="services.html" class="btn-orange">Book a Service Now →</a>
-      </div>
-    </section>
+      </section>
+    </main>
     <footer>
       <div class="container">
-        <div class="row g-4">
-          <div class="col-lg-4">
+        <div class="footer-grid">
+          <div>
             <div class="footer-brand">Quick<span>Serve</span></div>
-            <p class="mt-3">
-              Connecting you with trusted local professionals for all your
-              service needs.
+            <p>
+              Simple, friendly and reliable local services — all in one place.
             </p>
           </div>
-          <div class="col-6 col-lg-2">
+          <div>
             <h6>Company</h6>
             <a href="about.html">About Us</a
             ><a href="how-it-works.html">How It Works</a
-            ><a href="contact.html">Contact Us</a>
+            ><a href="contact.html">Contact</a>
           </div>
-          <div class="col-6 col-lg-2">
+          <div>
             <h6>Services</h6>
             <a href="services.html">Plumbing</a
-            ><a href="services.html">Electrical</a
             ><a href="services.html">Cleaning</a
-            ><a href="services.html">Painting</a>
+            ><a href="services.html">Electrical</a
+            ><a href="services.html">AC Repair</a>
           </div>
-          <div class="col-6 col-lg-2">
+          <div>
             <h6>Support</h6>
-            <a href="contact.html">Help Center</a
-            ><a href="#">Terms & Conditions</a><a href="#">Privacy Policy</a>
-          </div>
-          <div class="col-lg-2">
-            <h6>Newsletter</h6>
-            <p class="small">Subscribe for updates and offers.</p>
-            <form>
-              <input
-                class="form-control mb-2"
-                type="email"
-                placeholder="Enter your email"
-              /><button class="btn-orange w-100" type="submit">
-                Subscribe
-              </button>
-            </form>
+            <a href="contact.html">Help Center</a><a href="#">Terms</a
+            ><a href="#">Privacy</a>
           </div>
         </div>
-        <hr class="border-secondary my-4" />
-        <div class="d-flex justify-content-between flex-wrap small">
+        <div class="copyright">
           <span>© 2026 QuickServe. All Rights Reserved.</span
-          ><span>Made with ♥ for a better experience.</span>
+          ><span>Local Services. Simplified.</span>
         </div>
       </div>
     </footer>
